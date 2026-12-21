@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video to WAV Converter Demo</title>
+<link rel="stylesheet" href="popup.css">
+<script src="popup.js" defer></script>
+</head>
+<body>
+<header class="editor-heading"><span class="square">W</span><div><h1>Video to WAV Converter</h1><p>A small audio editing desk</p></div></header><section class="track"><div class="ruler"><span>00:00</span><span>00:12</span><span>00:24</span></div><div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Illustrative timeline · no media loaded</p></section><div class="range-fields"><label>Start <input id="from" type="number" min="0" max="23" value="2"> seconds</label><span>→</span><label>End <input id="until" type="number" min="1" max="24" value="20"> seconds</label></div><dl class="specs"><div><dt>Format</dt><dd>WAV</dd></div><div><dt>Sample format</dt><dd>16-bit PCM</dd></div><div><dt>Channels</dt><dd>Stereo</dd></div></dl><button class="paper-button" data-demo-primary>Preview the selected passage</button><output data-demo-status aria-live="polite">18-second example range.</output>
+<p class="demo-disclosure">Interface demo — audio is not processed.</p>
+<a class="working-link" href="https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk" target="_blank" rel="noopener noreferrer">Get the working extension ↗</a>
+</body>
+</html>
