@@ -2,9 +2,9 @@
 
 Video to WAV Converter saves a video's audio as an uncompressed WAV file in Chrome. Audio Extractor lets you choose a recording on your computer, select WAV, and export the full track or a chosen section. Use the resulting audio in a voice edit, a presentation soundtrack, or a project that expects a PCM file.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=video-to-wav-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=video-to-wav-converter&utm_content=text)
 
 ## WAV output for an editing workflow
 
@@ -39,4 +39,4 @@ WAV stores the decoded sound of the source track. Any compression artifacts or n
 
 The selected input must be a video of up to 128 MiB. The extension processes one file at a time and exports the marked default audio track, falling back to the first audio track. Output is stereo. Keep those settings in mind when preparing material that originally contains multiple languages or surround audio.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=video-to-wav-converter&utm_content=text)**
